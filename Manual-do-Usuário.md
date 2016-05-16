@@ -37,7 +37,7 @@ Na rodada final, o jogador escolhe se ele irá permanecer com a sua maleta inici
 
 Bom Divertimento
 
-![](https://github.com/nathanlederman/ProjetoFinal/blob/master/MA OE.JPG)
+![](https://github.com/nathanlederman/ProjetoFinal/blob/master/MA OE.JPG))
 
 Created by BrunoIampolsky
 & Nathanlederman & Luizvieira123
